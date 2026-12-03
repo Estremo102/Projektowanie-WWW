@@ -1,0 +1,34 @@
+.block {
+    display: block;
+}
+
+.inline-block {
+    display: inline-block;
+}
+
+.inline {
+    display: inline;
+}
+
+div.inline, div.inline-block {
+    height: 100px;
+    width: 300px;
+    border: 1px black solid;
+}
+
+.flex {
+    display: flex;
+}
+
+.red, .blue {
+    height: 100px;
+    width: 100px;
+}
+
+.red {
+    background-color: red;
+}
+
+.blue {
+    background-color: blue;
+}

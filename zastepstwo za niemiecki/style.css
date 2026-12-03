@@ -1,0 +1,49 @@
+.czarny {
+    background-color: #000000;
+}
+
+.czerwony {
+    background-color: #FF0000;
+}
+
+.zloty {
+    background-color: #FFDF00;
+}
+
+div {
+    width: 500px;
+    height: 100px;
+}
+
+div:hover {
+    width: 700px;
+}
+
+p {
+    margin: 0;
+    padding: 30px;
+    font-size: 40px;
+    display: none;
+    color: #FFFFFF;
+}
+
+div:hover p {
+    display: block;
+}
+
+div.zloty p{
+    color: #000000;
+}
+
+.przycisk {
+    width: 100px;
+    height: 40px;
+    border: #000000 2px solid;
+    background-color: #FF0000;
+}
+
+.przycisk:hover {
+    width: 100px;
+    height: 40px;
+    background-color: #FF4040;
+}
