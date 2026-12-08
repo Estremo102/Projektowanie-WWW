@@ -1,0 +1,6 @@
+div {
+    max-width: 500px;
+    min-width: 300px;
+    margin: auto;
+    border: 2px solid red;
+}
